@@ -1,4 +1,4 @@
-// Projet TraceGPS - API Java
+// Projet balise - API Java
 // Fichier : PasserellePWX.java
 // Cette classe fournit les outils permettant de "parser" un fichier PWX pour mettre à jour un objet Trace.<br>
 // Dernière mise à jour : 16/11/2021 par Laureline
