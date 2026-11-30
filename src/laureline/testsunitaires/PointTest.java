@@ -2,12 +2,31 @@ package laureline.testsunitaires;
 
 import static org.junit.Assert.*;
 
+import java.util.Locale;
+
+import org.junit.AfterClass;
 import org.junit.Before;
+import org.junit.BeforeClass;
 import org.junit.Test;
 
 import laureline.classes.Point;
 
 public class PointTest {
+
+	private static Locale localeParDefaut;
+
+	// Les tests toString attendent le format numérique français (virgule décimale).
+	// La locale est donc fixée à fr_FR pendant les tests, puis restaurée.
+	@BeforeClass
+	public static void fixerLocale() {
+		localeParDefaut = Locale.getDefault();
+		Locale.setDefault(Locale.FRANCE);
+	}
+
+	@AfterClass
+	public static void restaurerLocale() {
+		Locale.setDefault(localeParDefaut);
+	}
 
 	private Point point1;
 	private Point point2;

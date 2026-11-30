@@ -4,14 +4,32 @@ import static org.junit.Assert.*;
 
 import java.text.ParseException;
 import java.util.Date;
+import java.util.Locale;
 
+import org.junit.AfterClass;
 import org.junit.Before;
+import org.junit.BeforeClass;
 import org.junit.Test;
 
 import laureline.classes.Outils;
 import laureline.classes.PointDeTrace;
 
 public class PointDeTraceTest {
+
+	private static Locale localeParDefaut;
+
+	// Les tests toString attendent le format numérique français (virgule décimale).
+	// La locale est donc fixée à fr_FR pendant les tests, puis restaurée.
+	@BeforeClass
+	public static void fixerLocale() {
+		localeParDefaut = Locale.getDefault();
+		Locale.setDefault(Locale.FRANCE);
+	}
+
+	@AfterClass
+	public static void restaurerLocale() {
+		Locale.setDefault(localeParDefaut);
+	}
 
 	private PointDeTrace point1, point2, point3, point4, point5;  
 	
