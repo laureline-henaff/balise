@@ -5,7 +5,7 @@
  * @author Utilisateur
  *
  */
-module tracegps {
+module balise {
 	requires junit;
 	requires java.xml;
 }
