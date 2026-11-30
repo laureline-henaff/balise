@@ -1,4 +1,4 @@
-// Projet TraceGPS - API Java
+// Projet balise - API Java
 // Fichier : Passerelle.java
 // Cette classe abstraite fournit les outils permettant d'obtenir un document XML à partir d'un fichier ou d'un service web
 // Dernière mise à jour : 16/11/2021 par Laureline
