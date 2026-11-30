@@ -1,4 +1,4 @@
-// Projet TraceGPS - API Java
+// Projet balise - API Java
 // Fichier : PasserelleServicesWeb.java
 // Cette classe hérite de la classe Passerelle
 // Elle fournit des méthodes pour appeler les différents services web
