@@ -4,7 +4,9 @@ import static org.junit.Assert.*;
 
 import java.util.ArrayList;
 import java.util.Date;
+import java.util.Locale;
 
+import org.junit.AfterClass;
 import org.junit.BeforeClass;
 import org.junit.Test;
 
@@ -13,6 +15,21 @@ import laureline.classes.PointDeTrace;
 import laureline.classes.Trace;
 
 public class TraceTest {
+
+	private static Locale localeParDefaut;
+
+	// Les tests toString attendent le format numérique français (virgule décimale).
+	// La locale est donc fixée à fr_FR pendant les tests, puis restaurée.
+	@BeforeClass
+	public static void fixerLocale() {
+		localeParDefaut = Locale.getDefault();
+		Locale.setDefault(Locale.FRANCE);
+	}
+
+	@AfterClass
+	public static void restaurerLocale() {
+		Locale.setDefault(localeParDefaut);
+	}
 
 	private static Trace trace1;		// cette trace restera vide
 	private static Trace trace2;		// cette trace va comporter des points
