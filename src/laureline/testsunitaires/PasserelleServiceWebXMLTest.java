@@ -139,12 +139,12 @@ public class PasserelleServiceWebXMLTest {
 		// test visuel de la méthode getUnParcoursEtSesPoints
 		Trace laTrace = new Trace();
 		msg = PasserelleServicesWebXML.getUnParcoursEtSesPoints("europa", Outils.sha1("mdputilisateur"), 2, laTrace);
-		
+
 		// affichage de la réponse
-		System.out.println(msg);
-		
+		IO.println(msg);
+
 		// affichage de la trace
-		System.out.println(laTrace.toString());
+		IO.println(laTrace.toString());
 	}
 	
 	@Test
@@ -155,16 +155,17 @@ public class PasserelleServiceWebXMLTest {
 		//test visuel de la méthode getLesParcoursDunUtilisateur
 		ArrayList<Trace> lesTraces = new ArrayList<Trace>();
 		msg = PasserelleServicesWebXML.getLesParcoursDunUtilisateur("europa", Outils.sha1("mdputilisateur"), "callisto", lesTraces);
-		
+
 		//affichage de la réponse
-		System.out.println(msg);
-		
+		IO.println(msg);
+
 		//affichage du nombre de traces
-		System.out.println("Nombre de traces : " + lesTraces.size());
+		IO.println("Nombre de traces : " + lesTraces.size());
 		
 		//affichage de tous les utilisateurs
 		for (Trace uneTrace : lesTraces)
-		{	System.out.println(uneTrace.toString());
+		{
+			IO.println(uneTrace.toString());
 		}
 	}
 	

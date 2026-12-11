@@ -28,8 +28,8 @@ public class TestPasserelleFichierXML {
         String msg = laPasserelle.getUneTrace(nomFichier, laTrace);
 		
 		if ( msg.equals("") )
-			System.out.println(laTrace.toString());		// si aucune erreur
+			IO.println(laTrace.toString());		// si aucune erreur
 		else
-			System.out.println(msg);					// si erreur retournée par la passerelle
+			IO.println(msg);					// si erreur retournée par la passerelle
 	}
 }
