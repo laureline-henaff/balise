@@ -85,7 +85,7 @@ public class Trace {
 			return null;
 		else {
 			// au départ, les valeurs extrêmes sont celles du premier point
-			PointDeTrace premierPoint = _lesPointsDeTrace.get(0);
+			PointDeTrace premierPoint = _lesPointsDeTrace.getFirst();
 			double latMini = premierPoint.getLatitude();
 			double latMaxi = premierPoint.getLatitude();
 			double longMini = premierPoint.getLongitude();
@@ -111,7 +111,7 @@ public class Trace {
 			return 0;
 		else {
 			// au départ, les valeurs extrêmes sont celles du premier point
-			PointDeTrace premierPoint = _lesPointsDeTrace.get(0);
+			PointDeTrace premierPoint = _lesPointsDeTrace.getFirst();
 			double altMini = premierPoint.getAltitude();
 			double altMaxi = premierPoint.getAltitude();
 			// parcours des autres points (àpartir de la position 1)
@@ -241,7 +241,7 @@ public class Trace {
         }
         else
         {   // si déjà d'autres points dans la trace, on cumule la durée et la distance avec celle du dernier point stocké
-            PointDeTrace dernierPoint = (PointDeTrace) _lesPointsDeTrace.get(_lesPointsDeTrace.size()-1);
+            PointDeTrace dernierPoint = (PointDeTrace) _lesPointsDeTrace.getLast();
 
             long duree = (unPoint.getDateHeure().getTime() - dernierPoint.getDateHeure().getTime()) / 1000;		// en sec
             unPoint.setTempsCumule(dernierPoint.getTempsCumule() + duree);
