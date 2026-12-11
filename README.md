@@ -37,7 +37,7 @@ src/
 
 ## Prérequis
 
-- Java SE 18 ou plus récent
+- Java SE 19 ou plus récent
 - JUnit (avec Hamcrest) pour les tests unitaires
 - Un serveur qui expose l'API web de suivi (par défaut `http://127.0.0.1/ws-php-cartron/tracegps/api/`, modifiable dans `PasserelleServicesWebXML.java`)
 
