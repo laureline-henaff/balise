@@ -67,6 +67,15 @@ msg = PasserelleServicesWebXML.envoyerPosition(pseudo, mdpSha1, unPointDeTrace);
 - `laureline/testsunitaires` : tests JUnit des classes `Point`, `PointDeTrace`, `Trace`, `Utilisateur` et de la passerelle des services web.
 - `laureline/testsvisuels` : programmes `main` pour vérifier à la main les passerelles de fichiers et de services web.
 
+## Mises à jour de Java
+
+Le workflow `.github/workflows/migration-java.yml` vérifie chaque lundi si une nouvelle version de Java (JDK Eclipse Temurin) est sortie :
+
+- **version majeure** : une version à la fois, avec mise à jour de `.classpath`, `.java-version` et de ce README, et les recettes de migration d'OpenRewrite quand il y en a une ;
+- **correctif** : mise à jour de `.java-version`.
+
+Le bot compile le projet et lance les tests unitaires, sauf ceux du service web. Si tout passe, il fusionne sa pull request et cherche aussitôt la version suivante ; sinon, il laisse la pull request en brouillon. Il peut aussi être lancé à la main depuis l'onglet **Actions**.
+
 ## Auteur
 
 Laureline HENAFF, dans le cadre du BTS SIO (option SLAM).
