@@ -82,7 +82,7 @@ public class UtilisateurTest {
 
 	@Test
 	public void testSetAdrMail() {
-		utilisateur1.setAdrMail("delasalle.sio.fortounatto.y@gmail.com");;
+		utilisateur1.setAdrMail("delasalle.sio.fortounatto.y@gmail.com");
 		assertEquals("Test setPseudo", "delasalle.sio.fortounatto.y@gmail.com", utilisateur1.getAdrMail());
 	}
 

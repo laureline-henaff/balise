@@ -69,7 +69,7 @@ public class TraceTest {
 		
 		ArrayList<PointDeTrace> lesPoints2 = trace2.getLesPointsDeTrace();
 		assertEquals("Test getLesPointsDeTrace", 5, lesPoints2.size());	
-		PointDeTrace premierPoint = lesPoints2.get(0);
+		PointDeTrace premierPoint = lesPoints2.getFirst();
 		assertEquals("Test getLesPointsDeTrace", 48.5, premierPoint.getLatitude(), 0.001);	
 		PointDeTrace dernierPoint = lesPoints2.get(4);
 		assertEquals("Test getLesPointsDeTrace", 48.5, dernierPoint.getLatitude(), 0.001);	
@@ -207,7 +207,7 @@ public class TraceTest {
 	@Test
     public void testAjouterPoint()
     {
-        PointDeTrace point1 = (PointDeTrace) trace2.getLesPointsDeTrace().get(0);
+        PointDeTrace point1 = (PointDeTrace) trace2.getLesPointsDeTrace().getFirst();
         assertEquals(0, point1.getTempsCumule());
         assertEquals(0, point1.getDistanceCumulee(), 0.01);
         assertEquals(0, point1.getVitesse(), 0.01);
